@@ -12,29 +12,80 @@ and individual final project.
 
 ## Modules
 
-### Module 1
+<div class="module-grid">
 
-Introduction to Data Science.
+    <div class="module-card">
+        <span class="module-label">Module 01</span>
+        <h3>Module 1</h3>
+        <p>Course material and exercises.</p>
+        <a href="{{ site.github.repository_url }}/tree/main/M01">
+            Explore module →
+        </a>
+    </div>
 
-### Module 2 — Statistical Inference
+    <div class="module-card">
+        <span class="module-label">Module 02</span>
+        <h3>Statistical Inference</h3>
+        <p>
+            Statistical analysis of European rolling stock
+            procurement prices.
+        </p>
+        <a href="{{ site.github.repository_url }}/tree/main/M02">
+            Explore module →
+        </a>
+    </div>
 
-Statistical analysis of European rolling stock procurement
-prices, with a particular focus on inflation-adjusted
-price per seat.
+    <div class="module-card">
+        <span class="module-label">Module 03</span>
+        <h3>Machine Learning</h3>
+        <p>
+            Classification of single-decker and double-decker
+            rolling stock using procurement data.
+        </p>
+        <a href="{{ site.github.repository_url }}/tree/main/M03">
+            Explore module →
+        </a>
+    </div>
 
-### Module 3 — Machine Learning
+    <div class="module-card">
+        <span class="module-label">Module 04</span>
+        <h3>Documentation</h3>
+        <p>
+            Repository organization, software documentation
+            and reproducibility.
+        </p>
+        <a href="{{ site.github.repository_url }}/tree/main/M04">
+            Explore module →
+        </a>
+    </div>
 
-Classification of single-decker and double-decker
-rolling stock using procurement data.
+    <div class="module-card">
+        <span class="module-label">Module 05</span>
+        <h3>Module 5</h3>
+        <p>Course material and exercises.</p>
+        <a href="{{ site.github.repository_url }}/tree/main/M05">
+            Explore module →
+        </a>
+    </div>
 
-### Module 4 — Documentation
+    <div class="module-card">
+        <span class="module-label">Final Project</span>
+        <h3>Rolling Stock Market Analysis</h3>
+        <p>
+            Analysis of the evolution of European rolling stock
+            procurement prices.
+        </p>
+        <a href="{{ site.github.repository_url }}/tree/main/Final-Project">
+            Explore project →
+        </a>
+    </div>
 
-Repository organization, software documentation
-and reproducibility.
+</div>
 
-## Final Project
+## About this website
 
-Analysis of the evolution of European rolling stock
-procurement prices.
+This website is maintained as part of the CAS Applied Data
+Science at the University of Bern and will be updated
+throughout the programme.
 
-*Work in progress.*
+[View the GitHub repository]({{ site.github.repository_url }})
