@@ -1,0 +1,65 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.page-header {
+    background-color: #17324d;
+    background-image: linear-gradient(
+        120deg,
+        #17324d,
+        #28666e
+    );
+}
+
+.main-content {
+    max-width: 72rem;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+    color: #17324d;
+}
+
+.main-content a {
+    color: #28666e;
+}
+
+body {
+    background-color: #fafbfc;
+}
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(240px, 1fr)
+    );
+    gap: 1.25rem;
+    margin: 2rem 0;
+}
+
+.module-card {
+    background: white;
+    border: 1px solid #dce3e8;
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: 0.2s ease;
+}
+
+.module-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.module-card h3 {
+    margin-top: 0;
+}
+
+.module-label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #687b8c;
+    text-transform: uppercase;
+}
